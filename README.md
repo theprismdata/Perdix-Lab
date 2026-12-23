@@ -2,7 +2,7 @@
 
 **Built with GLM-Edge**
 
-Perdix-Lab은 GLM-Edge 1.5B Chat의 연산 구조를 PyTorch로 직접 구현하고, 질문에 따라 모델 내부 신호와 출력이 어떻게 달라지는지 조사하는 실험 프로젝트입니다. 추론에는 공개된 [GLM-Edge 1.5B Chat](https://huggingface.co/zai-org/glm-edge-1.5b-chat)의 가중치를 사용합니다.
+Perdix-Lab은 GLM-Edge 1.5B Chat의 연산 구조를 분석하여 재구축한 프로젝트이다. 추론에는 공개된 [GLM-Edge 1.5B Chat](https://huggingface.co/zai-org/glm-edge-1.5b-chat)의 가중치를 사용합니다.
 
 | 항목 | 구성 |
 | --- | --- |
