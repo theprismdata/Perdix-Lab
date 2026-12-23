@@ -1,0 +1,5 @@
+{
+  "prompt": "Fix shared default list but preserve mutation of an explicitly supplied list. Existing code:\ndef append_item(x, items=[]):\n    items.append(x)\n    return items Return only Python code in Markdown code fences. No explanation.",
+  "response": "```python\ndef append_item(x, items=[]):\n    items.append(x)\n    return items\n```",
+  "tokens": 22
+}

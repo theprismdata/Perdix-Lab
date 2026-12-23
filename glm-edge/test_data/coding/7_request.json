@@ -1,0 +1,5 @@
+{
+  "prompt": "Fix the bug in calc.py. The function must return the square of its input. First inspect the file. Available tool: READ calc.py. Respond with exactly READ calc.py and nothing else.",
+  "response": "READ calc.py",
+  "tokens": 3
+}

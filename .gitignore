@@ -1,0 +1,40 @@
+# Local data, training runs and model weights
+/data/
+/glm-edge/model-tunning-1/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.npz
+*.npy
+*.parquet
+*.gguf
+
+# Local environments and credentials
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+.cache/
+
+# Keep videos, voice tracks and trace rendering work local
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.aiff
+*.aif
+*.wav
+*.mp3
+*.m4a
+/glm-edge/name_trace/*
+!/glm-edge/name_trace/trace.py
+!/glm-edge/requirements.txt

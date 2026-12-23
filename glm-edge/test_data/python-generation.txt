@@ -1,0 +1,20 @@
+add(a, b) that returns the sum of two numbers
+```python
+def add(a, b):
+    return a + b
+```
+reverse_string(s) that returns the reversed string
+```python
+def reverse_string(s):
+    return s[::-1]
+```
+is_even(n) that returns True if n is even and False otherwise
+```python
+def is_even(n):
+    return n % 2 == 0
+```
+unique(items) that removes duplicates while preserving order
+```python
+def unique(items):
+    return list(dict.fromkeys(items))
+```

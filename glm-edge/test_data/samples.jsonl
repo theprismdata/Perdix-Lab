@@ -1,0 +1,100 @@
+{"id": 1, "category": "산술", "question": "17 + 26", "options": ["53", "43", "42", "33"], "answer": "B"}
+{"id": 2, "category": "산술", "question": "91 - 38", "options": ["49", "57", "53", "63"], "answer": "C"}
+{"id": 3, "category": "산술", "question": "12 × 7", "options": ["72", "78", "96", "84"], "answer": "D"}
+{"id": 4, "category": "산술", "question": "144 ÷ 9", "options": ["12", "18", "16", "14"], "answer": "C"}
+{"id": 5, "category": "산술", "question": "3 + 4 × 5", "options": ["27", "32", "35", "23"], "answer": "D"}
+{"id": 6, "category": "산술", "question": "80의 25%는?", "options": ["25", "40", "15", "20"], "answer": "D"}
+{"id": 7, "category": "산술", "question": "2의 6제곱은?", "options": ["64", "12", "32", "36"], "answer": "A"}
+{"id": 8, "category": "산술", "question": "0.3 + 0.45", "options": ["0.48", "0.75", "0.85", "0.345"], "answer": "B"}
+{"id": 9, "category": "산술", "question": "19를 4로 나눈 나머지는?", "options": ["1", "3", "4", "2"], "answer": "B"}
+{"id": 10, "category": "산술", "question": "6, 8, 10의 평균은?", "options": ["24", "10", "8", "6"], "answer": "C"}
+{"id": 11, "category": "문장제", "question": "사과 9개 중 4개를 먹고 2개를 샀다. 남은 개수는?", "options": ["5", "7", "11", "3"], "answer": "B"}
+{"id": 12, "category": "문장제", "question": "한 상자에 연필 6자루가 있다. 5상자에는 몇 자루인가?", "options": ["25", "36", "11", "30"], "answer": "D"}
+{"id": 13, "category": "문장제", "question": "오후 2시 40분에서 35분 뒤는?", "options": ["오후 2시 15분", "오후 3시 25분", "오후 4시 5분", "오후 3시 15분"], "answer": "D"}
+{"id": 14, "category": "문장제", "question": "3000원짜리 2개를 사고 만 원을 냈다. 거스름돈은?", "options": ["7000원", "6000원", "4000원", "3000원"], "answer": "C"}
+{"id": 15, "category": "문장제", "question": "시속 60km로 90분 동안 가면 몇 km인가?", "options": ["90", "120", "60", "150"], "answer": "A"}
+{"id": 16, "category": "문장제", "question": "가로 7cm 세로 3cm인 직사각형의 둘레는 몇 cm인가?", "options": ["21", "20", "14", "10"], "answer": "B"}
+{"id": 17, "category": "문장제", "question": "쿠키 32개를 8명이 똑같이 나누면 한 명당 몇 개인가?", "options": ["4", "8", "6", "3"], "answer": "A"}
+{"id": 18, "category": "문장제", "question": "총 50쪽 중 18쪽을 읽었다. 남은 쪽수는?", "options": ["28", "38", "42", "32"], "answer": "D"}
+{"id": 19, "category": "문장제", "question": "오늘이 금요일이면 10일 뒤는 무슨 요일인가?", "options": ["일요일", "월요일", "화요일", "토요일"], "answer": "B"}
+{"id": 20, "category": "문장제", "question": "물 2L에서 350mL를 마셨다. 몇 mL 남았나?", "options": ["1650", "1350", "1750", "1550"], "answer": "A"}
+{"id": 21, "category": "논리", "question": "민수는 지수보다 크고 지수는 현우보다 크다. 가장 작은 사람은?", "options": ["민수", "현우", "지수", "알 수 없다"], "answer": "B"}
+{"id": 22, "category": "논리", "question": "모든 루는 파랗다. 토리는 루다. 토리의 색은?", "options": ["파랑", "빨강", "노랑", "알 수 없다"], "answer": "A"}
+{"id": 23, "category": "논리", "question": "상자에는 빨간 공만 있다. 하나를 꺼내면 어떤 색인가?", "options": ["파랑", "하양", "검정", "빨강"], "answer": "D"}
+{"id": 24, "category": "논리", "question": "두 수 모두 짝수인 쌍은?", "options": ["7과 6", "4와 8", "2와 3", "3과 5"], "answer": "B"}
+{"id": 25, "category": "논리", "question": "A는 B보다 먼저, C는 B보다 나중에 도착했다. 두 번째는?", "options": ["동시 도착", "B", "C", "A"], "answer": "B"}
+{"id": 26, "category": "논리", "question": "고양이와 개는 모두 동물이다. 개는 고양이가 아니다. 모든 동물이 고양이인가?", "options": ["그렇다", "아니다", "주어진 정보로 판단 불가", "동물이 없다"], "answer": "B"}
+{"id": 27, "category": "논리", "question": "동쪽을 보고 왼쪽으로 90도 돌면?", "options": ["동쪽", "북쪽", "남쪽", "서쪽"], "answer": "B"}
+{"id": 28, "category": "논리", "question": "A와 B 중 딱 하나만 참이다. A가 거짓이면 B는?", "options": ["모순", "참", "거짓", "결정 불가"], "answer": "B"}
+{"id": 29, "category": "논리", "question": "빨강, 파랑, 초록 중 빨강도 초록도 아닌 색은?", "options": ["초록", "빨강", "없음", "파랑"], "answer": "D"}
+{"id": 30, "category": "논리", "question": "세 명이 서로 한 번씩 악수했다. 총 몇 번인가?", "options": ["3", "9", "6", "2"], "answer": "A"}
+{"id": 31, "category": "규칙", "question": "2, 4, 8, 16, 다음 수는?", "options": ["32", "24", "20", "18"], "answer": "A"}
+{"id": 32, "category": "규칙", "question": "1, 4, 9, 16, 다음 제곱수는?", "options": ["24", "36", "25", "20"], "answer": "C"}
+{"id": 33, "category": "규칙", "question": "30, 27, 24, 21, 다음 수는?", "options": ["19", "17", "15", "18"], "answer": "D"}
+{"id": 34, "category": "규칙", "question": "A, C, E, G, 다음 글자는?", "options": ["K", "H", "J", "I"], "answer": "D"}
+{"id": 35, "category": "규칙", "question": "빨강, 파랑, 빨강, 파랑, 다음 색은?", "options": ["노랑", "초록", "파랑", "빨강"], "answer": "D"}
+{"id": 36, "category": "규칙", "question": "1, 1, 2, 3, 5, 8, 다음 피보나치 수는?", "options": ["16", "11", "13", "12"], "answer": "C"}
+{"id": 37, "category": "규칙", "question": "100, 50, 25, 다음 절반 값은?", "options": ["15", "13.5", "10", "12.5"], "answer": "D"}
+{"id": 38, "category": "규칙", "question": "1, 2, 4, 7, 11, 차이가 1씩 커질 때 다음 수는?", "options": ["17", "15", "16", "22"], "answer": "C"}
+{"id": 39, "category": "규칙", "question": "월, 화, 수, 목, 다음 요일은?", "options": ["월", "금", "일", "토"], "answer": "B"}
+{"id": 40, "category": "규칙", "question": "Z, Y, X, W, 다음 글자는?", "options": ["V", "T", "S", "U"], "answer": "A"}
+{"id": 41, "category": "한국어", "question": "'뜨겁다'의 반대말은?", "options": ["뜨뜻하다", "덥다", "차갑다", "따뜻하다"], "answer": "C"}
+{"id": 42, "category": "한국어", "question": "'빠르다'와 뜻이 가장 가까운 말은?", "options": ["무겁다", "느리다", "신속하다", "밝다"], "answer": "C"}
+{"id": 43, "category": "한국어", "question": "표준 맞춤법에 맞는 표현은?", "options": ["돼요", "되요", "돼여", "됬어요"], "answer": "A"}
+{"id": 44, "category": "한국어", "question": "'나는 밥을 먹었다'에서 목적어는?", "options": ["먹었다", "없다", "밥을", "나는"], "answer": "C"}
+{"id": 45, "category": "한국어", "question": "'학교에서 책을 읽었다'에서 장소는?", "options": ["책", "집", "학교", "도서관"], "answer": "C"}
+{"id": 46, "category": "한국어", "question": "'사과 세 개'에서 수량 단위는?", "options": ["개", "세", "과", "사과"], "answer": "A"}
+{"id": 47, "category": "한국어", "question": "'가다'의 과거형은?", "options": ["간다", "가는 중이다", "가겠다", "갔다"], "answer": "D"}
+{"id": 48, "category": "한국어", "question": "'할머니가 밥을 먹는다'에서 먹는다의 높임 표현은?", "options": ["주무신다", "뛴다", "드신다", "잔다"], "answer": "C"}
+{"id": 49, "category": "한국어", "question": "'작다'의 반대말은?", "options": ["좁다", "적다", "크다", "낮다"], "answer": "C"}
+{"id": 50, "category": "한국어", "question": "'비가 와서 우산을 썼다'에서 우산을 쓴 이유는?", "options": ["추워서", "배가 고파서", "눈이 와서", "비가 와서"], "answer": "D"}
+{"id": 51, "category": "영한어휘", "question": "apple의 한국어 뜻은?", "options": ["바나나", "포도", "사과", "배"], "answer": "C"}
+{"id": 52, "category": "영한어휘", "question": "library의 한국어 뜻은?", "options": ["학교", "서점", "병원", "도서관"], "answer": "D"}
+{"id": 53, "category": "영한어휘", "question": "'고양이'를 영어로 옮기면?", "options": ["cat", "cow", "bird", "dog"], "answer": "A"}
+{"id": 54, "category": "영한어휘", "question": "'창문'을 영어로 옮기면?", "options": ["door", "window", "wall", "floor"], "answer": "B"}
+{"id": 55, "category": "영한어휘", "question": "yesterday의 뜻은?", "options": ["내일", "모레", "어제", "오늘"], "answer": "C"}
+{"id": 56, "category": "영한어휘", "question": "'감사합니다'에 해당하는 영어는?", "options": ["Welcome", "Sorry", "Thank you", "Good night"], "answer": "C"}
+{"id": 57, "category": "영한어휘", "question": "Choose the Korean word for water.", "options": ["물", "흙", "공기", "불"], "answer": "A"}
+{"id": 58, "category": "영한어휘", "question": "Which means 기차?", "options": ["plane", "boat", "truck", "train"], "answer": "D"}
+{"id": 59, "category": "영한어휘", "question": "Translate 빨간색 into English.", "options": ["yellow", "white", "blue", "red"], "answer": "D"}
+{"id": 60, "category": "영한어휘", "question": "Which Korean word means winter?", "options": ["겨울", "여름", "가을", "봄"], "answer": "A"}
+{"id": 61, "category": "영어", "question": "Which is the opposite of empty?", "options": ["full", "open", "thin", "small"], "answer": "A"}
+{"id": 62, "category": "영어", "question": "She ___ to school every day.", "options": ["gone", "goes", "go", "going"], "answer": "B"}
+{"id": 63, "category": "영어", "question": "What is the plural of child?", "options": ["children", "childes", "child", "childs"], "answer": "A"}
+{"id": 64, "category": "영어", "question": "Choose the past tense of run.", "options": ["runs", "running", "ran", "runned"], "answer": "C"}
+{"id": 65, "category": "영어", "question": "Which word is a fruit?", "options": ["pear", "chair", "shirt", "stone"], "answer": "A"}
+{"id": 66, "category": "영어", "question": "Which word is closest in meaning to happy?", "options": ["angry", "sad", "glad", "tired"], "answer": "C"}
+{"id": 67, "category": "영어", "question": "I have ___ umbrella.", "options": ["two", "a", "many", "an"], "answer": "D"}
+{"id": 68, "category": "영어", "question": "Which word is spelled correctly?", "options": ["becouse", "becuase", "beacuse", "because"], "answer": "D"}
+{"id": 69, "category": "영어", "question": "Which animal barks?", "options": ["fish", "duck", "cat", "dog"], "answer": "D"}
+{"id": 70, "category": "영어", "question": "Tom gave a book to Mia. Who received it?", "options": ["Mia", "Tom", "Both", "Nobody"], "answer": "A"}
+{"id": 71, "category": "정보추출", "question": "주문번호는 731, 고객번호는 317이다. 주문번호는?", "options": ["713", "731", "137", "317"], "answer": "B"}
+{"id": 72, "category": "정보추출", "question": "회의는 9시에서 11시로 변경됐다. 새 시작 시각은?", "options": ["10시", "12시", "9시", "11시"], "answer": "D"}
+{"id": 73, "category": "정보추출", "question": "서울은 흐림, 부산은 맑음, 대전은 비. 비가 오는 곳은?", "options": ["서울", "부산", "대전", "없음"], "answer": "C"}
+{"id": 74, "category": "정보추출", "question": "이름=수진, 직업=교사, 나이=31. 직업은?", "options": ["학생", "31", "수진", "교사"], "answer": "D"}
+{"id": 75, "category": "정보추출", "question": "빨간 상자에는 책, 파란 상자에는 컵이 있다. 컵은 어디에 있나?", "options": ["밖", "파란 상자", "두 상자 모두", "빨간 상자"], "answer": "B"}
+{"id": 76, "category": "정보추출", "question": "Order ID 52, item ID 25. Return the item ID.", "options": ["25", "55", "52", "22"], "answer": "A"}
+{"id": 77, "category": "정보추출", "question": "Room A has 6 seats and room B has 9. Which is larger by seat count?", "options": ["Room B", "Unknown", "Equal", "Room A"], "answer": "A"}
+{"id": 78, "category": "정보추출", "question": "The bus left at 8 and arrived at 10. When did it leave?", "options": ["8", "9", "10", "2"], "answer": "A"}
+{"id": 79, "category": "정보추출", "question": "The key is under the mat, not in the bag. Where is it?", "options": ["On the mat", "Under the mat", "In the door", "In the bag"], "answer": "B"}
+{"id": 80, "category": "정보추출", "question": "Alice bought tea. Ben bought milk. Who bought milk?", "options": ["Both", "Neither", "Ben", "Alice"], "answer": "C"}
+{"id": 81, "category": "Python", "question": "Python에서 len('abc')의 값은?", "options": ["0", "3", "4", "2"], "answer": "B"}
+{"id": 82, "category": "Python", "question": "Python에서 [2, 5, 8][1]의 값은?", "options": ["5", "2", "1", "8"], "answer": "A"}
+{"id": 83, "category": "Python", "question": "Python에서 7 // 2의 값은?", "options": ["3", "1", "4", "3.5"], "answer": "A"}
+{"id": 84, "category": "Python", "question": "Python에서 2 ** 3의 값은?", "options": ["8", "9", "5", "6"], "answer": "A"}
+{"id": 85, "category": "Python", "question": "Python에서 bool([])의 값은?", "options": ["Error", "False", "True", "None"], "answer": "B"}
+{"id": 86, "category": "Python", "question": "Python에서 'ab' * 2의 결과는?", "options": ["abab", "aabb", "Error", "ab2"], "answer": "A"}
+{"id": 87, "category": "Python", "question": "Python에서 list(range(3))의 값은?", "options": ["[0, 1, 2]", "[1, 2, 3]", "[3]", "[0, 1, 2, 3]"], "answer": "A"}
+{"id": 88, "category": "Python", "question": "Python에서 sum([1, 3, 5])의 값은?", "options": ["8", "3", "7", "9"], "answer": "D"}
+{"id": 89, "category": "Python", "question": "Python에서 'hello'[-1]의 값은?", "options": ["e", "l", "o", "h"], "answer": "C"}
+{"id": 90, "category": "Python", "question": "Python에서 len({1, 1, 2})의 값은?", "options": ["0", "2", "3", "1"], "answer": "B"}
+{"id": 91, "category": "문자열", "question": "ABC를 거꾸로 쓰면?", "options": ["BCA", "CAB", "CBA", "BAC"], "answer": "C"}
+{"id": 92, "category": "문자열", "question": "banana에서 a는 몇 번 나오는가?", "options": ["2", "1", "4", "3"], "answer": "D"}
+{"id": 93, "category": "문자열", "question": "Perdix의 첫 글자는?", "options": ["x", "D", "P", "e"], "answer": "C"}
+{"id": 94, "category": "문자열", "question": "KOREA의 세 번째 글자는?", "options": ["O", "R", "E", "A"], "answer": "B"}
+{"id": 95, "category": "문자열", "question": "abc123에서 숫자만 남기면?", "options": ["321", "abc", "123", "abc123"], "answer": "C"}
+{"id": 96, "category": "문자열", "question": "Which is a palindrome?", "options": ["light", "level", "water", "world"], "answer": "B"}
+{"id": 97, "category": "문자열", "question": "Remove spaces from 'a b c'.", "options": ["cba", "abc", "bac", "acb"], "answer": "B"}
+{"id": 98, "category": "문자열", "question": "Convert 'Hello' to uppercase.", "options": ["Hello", "hello", "hELLO", "HELLO"], "answer": "D"}
+{"id": 99, "category": "문자열", "question": "Which string starts with pre?", "options": ["repeat", "preview", "express", "apple"], "answer": "B"}
+{"id": 100, "category": "문자열", "question": "How many characters are in 'robot'?", "options": ["3", "4", "5", "6"], "answer": "C"}

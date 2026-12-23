@@ -1,0 +1,5 @@
+{
+  "prompt": "Implement binary_search(a, x) on sorted integers. Return an index or -1 if absent. Use binary search. Return only Python code in Markdown code fences. No explanation.",
+  "response": "```python\ndef binary_search(a, x):\n    left, right = 0, len(a) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if a[mid] == x:\n            return mid\n        elif a[mid] < x:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n```",
+  "tokens": 90
+}

@@ -1,0 +1,5 @@
+{
+  "prompt": "Implement class Stack with push(x), pop(), and peek(). Empty pop and peek must raise IndexError. Instances must be independent. Return only Python code in Markdown code fences. No explanation.",
+  "response": "```python\nclass Stack:\n    def __init__(self):\n        self.items = []\n\n    def push(self, x):\n        self.items.append(x)\n\n    def pop(self):\n        if not self.is_empty():\n            return self.items.pop()\n        else:\n            raise IndexError(\"pop from empty stack\")\n\n    def peek(self):\n        if not self.is_empty():\n            return self.items[-1]\n        else:\n            raise IndexError(\"peek from empty stack\")\n```",
+  "tokens": 97
+}

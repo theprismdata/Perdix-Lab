@@ -1,0 +1,5 @@
+{
+  "prompt": "Implement two Python files. price.py defines total(prices) summing the list. invoice.py imports total from price and defines invoice(prices) returning the string USD followed by a space and the total with two decimal places. Return two separate Python fenced code blocks in that order. Return only Python code in Markdown code fences. No explanation.",
+  "response": "```python\ndef total(prices):\n    return sum(prices)\n\ndef invoice(prices):\n    return f\"USD {total(prices):.2f}\"\n```",
+  "tokens": 38
+}

@@ -1,0 +1,5 @@
+{
+  "prompt": "Fix average(xs) to correctly average all numbers including negatives and return None for empty input. Existing code:\ndef average(xs):\n    return sum(xs) // len(xs) Return only Python code in Markdown code fences. No explanation.",
+  "response": "```python\ndef average(xs):\n    if not xs:  # Check if the list is empty\n        return None\n    return sum(xs) // len(xs)\n```",
+  "tokens": 38
+}

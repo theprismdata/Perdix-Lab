@@ -1,0 +1,5 @@
+{
+  "prompt": "Implement read_numbers(path) reading one integer per line from a UTF-8 file. Skip blank and invalid lines, return list of ints, return [] if file missing. Return only Python code in Markdown code fences. No explanation.",
+  "response": "```python\ndef read_numbers(path):\n    try:\n        with open(path, 'r', encoding='utf-8') as file:\n            numbers = []\n            for line in file:\n                if line.strip():\n                    number = int(line.strip())\n                    numbers.append(number)\n            return numbers\n    except FileNotFoundError:\n        return []\n```",
+  "tokens": 74
+}

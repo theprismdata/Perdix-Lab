@@ -1,0 +1,72 @@
+{
+  "2_search": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+  ],
+  "2_flatten": [
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+  ],
+  "3_coins": [
+    "Invalid code block count",
+    "Invalid code block count",
+    "Invalid code block count",
+    "Invalid code block count",
+    "Invalid code block count"
+  ],
+  "3_lcs": [
+    "OK",
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+  ],
+  "4_class": [
+    "AttributeError: 'Stack' object has no attribute 'is_empty'",
+    "AttributeError: 'Stack' object has no attribute 'is_empty'",
+    "AttributeError: 'Stack' object has no attribute 'is_empty'",
+    "AttributeError: 'Stack' object has no attribute 'is_empty'"
+  ],
+  "4_file": [
+    "OK",
+    "ValueError: invalid literal for int() with base 10: 'wrong'",
+    "OK",
+    "OK"
+  ],
+  "5_average": [
+    "OK",
+    "AssertionError",
+    "AssertionError",
+    "OK"
+  ],
+  "5_mutable": [
+    "AssertionError",
+    "OK",
+    "OK"
+  ],
+  "6_modules": [
+    "Invalid code block count",
+    "Invalid code block count",
+    "Invalid code block count",
+    "Invalid code block count",
+    "Invalid code block count"
+  ],
+  "7_patch": [
+    "OK",
+    "OK",
+    "OK",
+    "OK"
+  ],
+  "3_coins_extended": [
+    "AssertionError",
+    "OK",
+    "OK",
+    "OK",
+    "AssertionError"
+  ]
+}
